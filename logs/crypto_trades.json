@@ -17,12 +17,12 @@
       "units": 12038.809223383185,
       "entry_price": 0.09885875999999999,
       "entry_date": "2026-11-30T05:16:17.145228",
-      "highest_price": 0.09885875999999999,
+      "highest_price": 0.09901,
       "signal": 0.6042555155959928,
       "cost": 1191.3318934519248,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 0.09876
+      "current_price": 0.09901
     }
   },
   "trade_history": [
@@ -785,5 +785,5 @@
       "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-11-30T05:16:17.551852"
+  "saved_at": "2026-11-30T20:41:14.857994"
 }
