@@ -2,8 +2,8 @@
   "triggered": false,
   "trigger_reason": "",
   "trigger_date": null,
-  "daily_start": "2026-11-30",
-  "daily_start_val": 10828.711557037988,
+  "daily_start": "2026-12-01",
+  "daily_start_val": 10828.841649609878,
   "weekly_start": "2026-11-30",
   "weekly_start_val": 10828.711557037988
 }
