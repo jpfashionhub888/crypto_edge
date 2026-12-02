@@ -1,72 +1,72 @@
 {
   "BTC/USDT": {
-    "prediction": 0.5111092631655914,
+    "prediction": 0.4754966193410999,
     "signal": "HOLD",
-    "price": 84450.02,
+    "price": 84496.87,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "ETH/USDT": {
-    "prediction": 0.5121057558820492,
+    "prediction": 0.5161738311212728,
     "signal": "HOLD",
-    "price": 2696.62,
+    "price": 2688.44,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "SOL/USDT": {
-    "prediction": 0.4037911930718217,
+    "prediction": 0.4256837733292008,
     "signal": "HOLD",
-    "price": 121.27,
+    "price": 122.04,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "XRP/USDT": {
-    "prediction": 0.35195482501025854,
-    "signal": "AVOID",
-    "price": 1.5267,
+    "prediction": 0.47487090061382814,
+    "signal": "HOLD",
+    "price": 1.5099,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "ADA/USDT": {
-    "prediction": 0.32118435401603584,
+    "prediction": 0.25214759021793237,
     "signal": "AVOID",
-    "price": 0.25421,
+    "price": 0.25514,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "AVAX/USDT": {
-    "prediction": 0.49568733614488203,
+    "prediction": 0.47284810377430675,
     "signal": "HOLD",
-    "price": 10.886,
+    "price": 10.907,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "DOGE/USDT": {
-    "prediction": 0.5114759076665009,
+    "prediction": 0.44070870331850953,
     "signal": "HOLD",
-    "price": 0.09684,
+    "price": 0.09682,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "LINK/USDT": {
-    "prediction": 0.43710858296876354,
+    "prediction": 0.44558327534353326,
     "signal": "HOLD",
-    "price": 14.157,
+    "price": 13.951,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "DOT/USDT": {
-    "prediction": 0.2946407062213751,
-    "signal": "AVOID",
-    "price": 1.2691,
+    "prediction": 0.4789599928662419,
+    "signal": "HOLD",
+    "price": 1.1653,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   },
   "SHIB/USDT": {
-    "prediction": 0.2159375217233068,
+    "prediction": 0.21966223230717857,
     "signal": "AVOID",
-    "price": 5.93e-06,
+    "price": 5.92e-06,
     "fear_greed": 12,
-    "btc_dominance": 57.917403779438494
+    "btc_dominance": 57.671540263821385
   }
 }

@@ -11,7 +11,7 @@
       "cost": 902.4903901363687,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.0756976204582799,
-      "current_price": 2696.62
+      "current_price": 2688.44
     },
     "DOGE/USDT": {
       "units": 12038.809223383185,
@@ -22,7 +22,7 @@
       "cost": 1191.3318934519248,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 0.09684
+      "current_price": 0.09682
     }
   },
   "trade_history": [
@@ -785,5 +785,5 @@
       "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-01T13:10:57.596334"
+  "saved_at": "2026-12-02T13:25:38.368305"
 }
