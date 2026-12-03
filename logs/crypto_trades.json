@@ -1,5 +1,5 @@
 {
-  "capital": 8646.830673658684,
+  "capital": 9763.480947908403,
   "starting_capital": 10000.0,
   "positions": {
     "ETH/USDT": {
@@ -11,18 +11,7 @@
       "cost": 902.4903901363687,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.0756976204582799,
-      "current_price": 2688.44
-    },
-    "DOGE/USDT": {
-      "units": 12038.809223383185,
-      "entry_price": 0.09885875999999999,
-      "entry_date": "2026-11-30T05:16:17.145228",
-      "highest_price": 0.09901,
-      "signal": 0.6042555155959928,
-      "cost": 1191.3318934519248,
-      "reason": "EXTREME_FEAR",
-      "stop_loss_pct": 0.1,
-      "current_price": 0.09682
+      "current_price": 2691.2
     }
   },
   "trade_history": [
@@ -783,7 +772,18 @@
       "cost": 1191.3318934519248,
       "date": "2026-11-30T05:16:17.145237",
       "reason": "EXTREME_FEAR"
+    },
+    {
+      "action": "SELL",
+      "symbol": "DOGE/USDT",
+      "units": 12038.809223383185,
+      "price": 0.09284706,
+      "revenue": 1116.6502742497198,
+      "pnl": -74.68161920220496,
+      "pnl_pct": -0.06081099945012455,
+      "date": "2026-12-03T17:41:21.087451",
+      "reason": "trailing_stop"
     }
   ],
-  "saved_at": "2026-12-02T13:25:38.368305"
+  "saved_at": "2026-12-03T17:41:21.725724"
 }
