@@ -4,69 +4,69 @@
     "signal": "HOLD",
     "price": 83653.19,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "ETH/USDT": {
     "prediction": 0.5197245534920116,
     "signal": "HOLD",
     "price": 2678.34,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "SOL/USDT": {
     "prediction": 0.48557613601695165,
     "signal": "HOLD",
     "price": 119.15,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "XRP/USDT": {
     "prediction": 0.4271439045801607,
     "signal": "HOLD",
     "price": 1.496,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "ADA/USDT": {
     "prediction": 0.2784080869530663,
     "signal": "AVOID",
     "price": 0.24419,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "AVAX/USDT": {
     "prediction": 0.4648945464126881,
     "signal": "HOLD",
     "price": 11.431,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "DOGE/USDT": {
     "prediction": 0.48459131924197385,
     "signal": "HOLD",
     "price": 0.09373,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "LINK/USDT": {
     "prediction": 0.46492554700532485,
     "signal": "HOLD",
     "price": 14.618,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "DOT/USDT": {
     "prediction": 0.45337986140016506,
     "signal": "HOLD",
     "price": 1.2213,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   },
   "SHIB/USDT": {
     "prediction": 0.5254547397305671,
     "signal": "HOLD",
     "price": 5.73e-06,
     "fear_greed": 6,
-    "btc_dominance": 55.730556862848445
+    "btc_dominance": 54.21453284661381
   }
 }
