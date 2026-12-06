@@ -11,7 +11,7 @@
       "cost": 902.4903901363687,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.0756976204582799,
-      "current_price": 2678.34
+      "current_price": 2706.69
     }
   },
   "trade_history": [
@@ -785,5 +785,5 @@
       "reason": "trailing_stop"
     }
   ],
-  "saved_at": "2026-12-04T20:07:25.843553"
+  "saved_at": "2026-12-06T01:23:42.111289"
 }
