@@ -1,5 +1,5 @@
 {
-  "capital": 9763.480947908403,
+  "capital": 8482.953437769891,
   "starting_capital": 10000.0,
   "positions": {
     "ETH/USDT": {
@@ -11,7 +11,18 @@
       "cost": 902.4903901363687,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.0756976204582799,
-      "current_price": 2706.69
+      "current_price": 2668.79
+    },
+    "SHIB/USDT": {
+      "units": 223031464.50000897,
+      "entry_price": 5.7357299999999995e-06,
+      "entry_date": "2026-12-07T05:19:32.434197",
+      "highest_price": 5.7357299999999995e-06,
+      "signal": 0.6544644775789861,
+      "cost": 1280.527510138513,
+      "reason": "EXTREME_FEAR",
+      "stop_loss_pct": 0.1,
+      "current_price": 5.73e-06
     }
   },
   "trade_history": [
@@ -783,7 +794,16 @@
       "pnl_pct": -0.06081099945012455,
       "date": "2026-12-03T17:41:21.087451",
       "reason": "trailing_stop"
+    },
+    {
+      "action": "BUY",
+      "symbol": "SHIB/USDT",
+      "units": 223031464.50000897,
+      "price": 5.7357299999999995e-06,
+      "cost": 1280.527510138513,
+      "date": "2026-12-07T05:19:32.434206",
+      "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-06T22:33:24.690597"
+  "saved_at": "2026-12-07T05:19:32.909209"
 }
