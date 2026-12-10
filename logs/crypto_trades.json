@@ -11,7 +11,7 @@
       "cost": 902.4903901363687,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.0756976204582799,
-      "current_price": 2726.65
+      "current_price": 2711.94
     },
     "SHIB/USDT": {
       "units": 223031464.50000897,
@@ -22,7 +22,7 @@
       "cost": 1280.527510138513,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 5.91e-06
+      "current_price": 5.89e-06
     }
   },
   "trade_history": [
@@ -805,5 +805,5 @@
       "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-09T08:41:31.462751"
+  "saved_at": "2026-12-10T02:00:57.647455"
 }
