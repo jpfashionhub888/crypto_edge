@@ -1,28 +1,17 @@
 {
-  "capital": 8482.953437769891,
+  "capital": 9480.929744984496,
   "starting_capital": 10000.0,
   "positions": {
-    "ETH/USDT": {
-      "units": 0.3680258701133111,
-      "entry_price": 2449.79735,
-      "entry_date": "2026-11-22T04:10:20.511332",
-      "highest_price": 2775.68,
-      "signal": 0.6089560265212297,
-      "cost": 902.4903901363687,
-      "reason": "EXTREME_FEAR",
-      "stop_loss_pct": 0.0756976204582799,
-      "current_price": 2699.18
-    },
-    "SHIB/USDT": {
-      "units": 223031464.50000897,
-      "entry_price": 5.7357299999999995e-06,
-      "entry_date": "2026-12-07T05:19:32.434197",
-      "highest_price": 5.91e-06,
-      "signal": 0.6544644775789861,
-      "cost": 1280.527510138513,
+    "LINK/USDT": {
+      "units": 85.90863726565107,
+      "entry_price": 12.745733,
+      "entry_date": "2026-12-13T10:55:05.470684",
+      "highest_price": 12.745733,
+      "signal": 0.644748722439709,
+      "cost": 1096.0635215348202,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 5.8e-06
+      "current_price": 12.733
     }
   },
   "trade_history": [
@@ -803,7 +792,38 @@
       "cost": 1280.527510138513,
       "date": "2026-12-07T05:19:32.434206",
       "reason": "EXTREME_FEAR"
+    },
+    {
+      "action": "BUY",
+      "symbol": "LINK/USDT",
+      "units": 85.90863726565107,
+      "price": 12.745733,
+      "cost": 1096.0635215348202,
+      "date": "2026-12-13T10:55:05.470696",
+      "reason": "EXTREME_FEAR"
+    },
+    {
+      "action": "SELL",
+      "symbol": "ETH/USDT",
+      "units": 0.3680258701133111,
+      "price": 2474.81271,
+      "revenue": 909.8843058642663,
+      "pnl": 7.393915727897593,
+      "pnl_pct": 0.010211195632161302,
+      "date": "2026-12-13T10:55:06.089849",
+      "reason": "trailing_stop"
+    },
+    {
+      "action": "SELL",
+      "symbol": "SHIB/USDT",
+      "units": 223031464.50000897,
+      "price": 5.3146799999999996e-06,
+      "revenue": 1184.1555228851587,
+      "pnl": -96.37198725335429,
+      "pnl_pct": -0.07340826712554462,
+      "date": "2026-12-13T10:55:06.708788",
+      "reason": "trailing_stop"
     }
   ],
-  "saved_at": "2026-12-11T09:57:12.925107"
+  "saved_at": "2026-12-13T10:55:07.322229"
 }
