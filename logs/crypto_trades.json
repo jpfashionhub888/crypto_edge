@@ -1,17 +1,28 @@
 {
-  "capital": 9480.929744984496,
+  "capital": 8338.436794163517,
   "starting_capital": 10000.0,
   "positions": {
     "LINK/USDT": {
       "units": 85.90863726565107,
       "entry_price": 12.745733,
       "entry_date": "2026-12-13T10:55:05.470684",
-      "highest_price": 12.798,
+      "highest_price": 13.027,
       "signal": 0.644748722439709,
       "cost": 1096.0635215348202,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 12.798
+      "current_price": 13.027
+    },
+    "BTC/USDT": {
+      "units": 0.013738719774653555,
+      "entry_price": 83075.54255,
+      "entry_date": "2026-12-15T17:43:53.474731",
+      "highest_price": 83075.54255,
+      "signal": 0.6013183403437341,
+      "cost": 1142.4929508209796,
+      "reason": "EXTREME_FEAR",
+      "stop_loss_pct": 0.049419048542825264,
+      "current_price": 82992.55
     }
   },
   "trade_history": [
@@ -823,7 +834,16 @@
       "pnl_pct": -0.07340826712554462,
       "date": "2026-12-13T10:55:06.708788",
       "reason": "trailing_stop"
+    },
+    {
+      "action": "BUY",
+      "symbol": "BTC/USDT",
+      "units": 0.013738719774653555,
+      "price": 83075.54255,
+      "cost": 1142.4929508209796,
+      "date": "2026-12-15T17:43:53.474740",
+      "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-14T20:15:40.344995"
+  "saved_at": "2026-12-15T17:43:54.023295"
 }
