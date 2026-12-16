@@ -6,23 +6,23 @@
       "units": 85.90863726565107,
       "entry_price": 12.745733,
       "entry_date": "2026-12-13T10:55:05.470684",
-      "highest_price": 13.027,
+      "highest_price": 13.366,
       "signal": 0.644748722439709,
       "cost": 1096.0635215348202,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 13.027
+      "current_price": 13.366
     },
     "BTC/USDT": {
       "units": 0.013738719774653555,
       "entry_price": 83075.54255,
       "entry_date": "2026-12-15T17:43:53.474731",
-      "highest_price": 83075.54255,
+      "highest_price": 83757.79,
       "signal": 0.6013183403437341,
       "cost": 1142.4929508209796,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.049419048542825264,
-      "current_price": 82992.55
+      "current_price": 83757.79
     }
   },
   "trade_history": [
@@ -845,5 +845,5 @@
       "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-15T17:43:54.023295"
+  "saved_at": "2026-12-16T09:03:14.365284"
 }
