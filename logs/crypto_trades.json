@@ -1,5 +1,5 @@
 {
-  "capital": 7227.073763494742,
+  "capital": 6352.886157380319,
   "starting_capital": 10000.0,
   "positions": {
     "BTC/USDT": {
@@ -34,6 +34,17 @@
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.0927608037434628,
       "current_price": 5.19e-06
+    },
+    "DOT/USDT": {
+      "units": 760.2979084728781,
+      "entry_price": 1.1486474999999998,
+      "entry_date": "2026-12-18T23:16:11.691968",
+      "highest_price": 1.1486474999999998,
+      "signal": 0.6035927392767799,
+      "cost": 874.1876061144226,
+      "reason": "EXTREME_FEAR",
+      "stop_loss_pct": 0.1,
+      "current_price": 1.1475
     }
   },
   "trade_history": [
@@ -883,7 +894,16 @@
       "cost": 989.2622882855417,
       "date": "2026-12-18T17:09:31.254280",
       "reason": "EXTREME_FEAR"
+    },
+    {
+      "action": "BUY",
+      "symbol": "DOT/USDT",
+      "units": 760.2979084728781,
+      "price": 1.1486474999999998,
+      "cost": 874.1876061144226,
+      "date": "2026-12-18T23:16:11.691976",
+      "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-18T17:09:31.817896"
+  "saved_at": "2026-12-18T23:16:12.189007"
 }
