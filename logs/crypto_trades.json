@@ -1,5 +1,5 @@
 {
-  "capital": 9421.208178771549,
+  "capital": 8216.336051780283,
   "starting_capital": 10000.0,
   "positions": {
     "BTC/USDT": {
@@ -11,7 +11,18 @@
       "cost": 1142.4929508209796,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.049419048542825264,
-      "current_price": 81900.57
+      "current_price": 83168.15
+    },
+    "ADA/USDT": {
+      "units": 5096.922654036082,
+      "entry_price": 0.23615591999999996,
+      "entry_date": "2026-12-18T03:18:48.537868",
+      "highest_price": 0.23615591999999996,
+      "signal": 0.6381697388078439,
+      "cost": 1204.872126991265,
+      "reason": "EXTREME_FEAR",
+      "stop_loss_pct": 0.1,
+      "current_price": 0.23592
     }
   },
   "trade_history": [
@@ -843,7 +854,16 @@
       "pnl_pct": -0.010149435893565354,
       "date": "2026-12-17T03:59:14.233497",
       "reason": "trailing_stop"
+    },
+    {
+      "action": "BUY",
+      "symbol": "ADA/USDT",
+      "units": 5096.922654036082,
+      "price": 0.23615591999999996,
+      "cost": 1204.872126991265,
+      "date": "2026-12-18T03:18:48.537881",
+      "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-17T23:18:16.247176"
+  "saved_at": "2026-12-18T03:18:50.393729"
 }
