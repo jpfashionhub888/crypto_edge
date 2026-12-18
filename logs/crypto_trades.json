@@ -1,5 +1,5 @@
 {
-  "capital": 8216.336051780283,
+  "capital": 7227.073763494742,
   "starting_capital": 10000.0,
   "positions": {
     "BTC/USDT": {
@@ -23,6 +23,17 @@
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
       "current_price": 0.23592
+    },
+    "SHIB/USDT": {
+      "units": 190228656.55948493,
+      "entry_price": 5.19519e-06,
+      "entry_date": "2026-12-18T17:09:31.254270",
+      "highest_price": 5.19519e-06,
+      "signal": 0.6008071732471345,
+      "cost": 989.2622882855417,
+      "reason": "EXTREME_FEAR",
+      "stop_loss_pct": 0.0927608037434628,
+      "current_price": 5.19e-06
     }
   },
   "trade_history": [
@@ -863,7 +874,16 @@
       "cost": 1204.872126991265,
       "date": "2026-12-18T03:18:48.537881",
       "reason": "EXTREME_FEAR"
+    },
+    {
+      "action": "BUY",
+      "symbol": "SHIB/USDT",
+      "units": 190228656.55948493,
+      "price": 5.19519e-06,
+      "cost": 989.2622882855417,
+      "date": "2026-12-18T17:09:31.254280",
+      "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-18T10:13:34.836787"
+  "saved_at": "2026-12-18T17:09:31.817896"
 }
