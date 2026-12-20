@@ -11,7 +11,7 @@
       "cost": 1142.4929508209796,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.049419048542825264,
-      "current_price": 83168.15
+      "current_price": 82318.05
     },
     "ADA/USDT": {
       "units": 5096.922654036082,
@@ -22,7 +22,7 @@
       "cost": 1204.872126991265,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 0.23592
+      "current_price": 0.22981
     },
     "SHIB/USDT": {
       "units": 190228656.55948493,
@@ -33,18 +33,18 @@
       "cost": 989.2622882855417,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.0927608037434628,
-      "current_price": 5.19e-06
+      "current_price": 5.14e-06
     },
     "DOT/USDT": {
       "units": 760.2979084728781,
       "entry_price": 1.1486474999999998,
       "entry_date": "2026-12-18T23:16:11.691968",
-      "highest_price": 1.1486474999999998,
+      "highest_price": 1.1715,
       "signal": 0.6035927392767799,
       "cost": 874.1876061144226,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 1.1475
+      "current_price": 1.1715
     }
   },
   "trade_history": [
@@ -905,5 +905,5 @@
       "reason": "EXTREME_FEAR"
     }
   ],
-  "saved_at": "2026-12-18T23:16:12.189007"
+  "saved_at": "2026-12-20T02:56:26.271525"
 }
