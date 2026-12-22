@@ -4,69 +4,69 @@
     "signal": "HOLD",
     "price": 81486.15,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "ETH/USDT": {
     "prediction": 0.6470468453328215,
     "signal": "BUY",
     "price": 2403.56,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "SOL/USDT": {
     "prediction": 0.407653120759659,
     "signal": "HOLD",
     "price": 103.47,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "XRP/USDT": {
     "prediction": 0.5146016204256305,
     "signal": "HOLD",
     "price": 1.2951,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "ADA/USDT": {
     "prediction": 0.6328307839381125,
     "signal": "BUY",
     "price": 0.21843,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "AVAX/USDT": {
     "prediction": 0.5769938843138578,
     "signal": "HOLD",
     "price": 9.762,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "DOGE/USDT": {
     "prediction": 0.5276113946703476,
     "signal": "HOLD",
     "price": 0.07917,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "LINK/USDT": {
     "prediction": 0.47441036397504976,
     "signal": "HOLD",
     "price": 11.967,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "DOT/USDT": {
-    "prediction": 0.4333441802834603,
-    "signal": "HOLD",
+    "prediction": 0.3805393254360754,
+    "signal": "AVOID",
     "price": 1.1156,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   },
   "SHIB/USDT": {
-    "prediction": 0.44507119807331974,
+    "prediction": 0.4109618269786488,
     "signal": "HOLD",
     "price": 4.99e-06,
     "fear_greed": 12,
-    "btc_dominance": 53.407433710445176
+    "btc_dominance": 53.828013158944145
   }
 }
