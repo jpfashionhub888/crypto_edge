@@ -1,5 +1,5 @@
 {
-  "capital": 6584.378793645439,
+  "capital": 7529.823773231051,
   "starting_capital": 10000.0,
   "positions": {
     "BTC/USDT": {
@@ -11,18 +11,7 @@
       "cost": 1142.4929508209796,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.049419048542825264,
-      "current_price": 81486.15
-    },
-    "SHIB/USDT": {
-      "units": 190228656.55948493,
-      "entry_price": 5.19519e-06,
-      "entry_date": "2026-12-18T17:09:31.254270",
-      "highest_price": 5.19519e-06,
-      "signal": 0.6008071732471345,
-      "cost": 989.2622882855417,
-      "reason": "EXTREME_FEAR",
-      "stop_loss_pct": 0.0927608037434628,
-      "current_price": 4.99e-06
+      "current_price": 82119.65
     },
     "ETH/USDT": {
       "units": 0.38092177438615726,
@@ -33,7 +22,7 @@
       "cost": 924.8623144696678,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.07585647016791294,
-      "current_price": 2403.56
+      "current_price": 2411.68
     },
     "ADA/USDT": {
       "units": 3703.9909612042998,
@@ -44,7 +33,7 @@
       "cost": 836.1790163956108,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 0.21843
+      "current_price": 0.22093
     }
   },
   "trade_history": [
@@ -943,7 +932,18 @@
       "pnl_pct": -0.02974202268319916,
       "date": "2026-12-22T04:56:50.994120",
       "reason": "trailing_stop"
+    },
+    {
+      "action": "SELL",
+      "symbol": "SHIB/USDT",
+      "units": 190228656.55948493,
+      "price": 4.9750199999999995e-06,
+      "revenue": 945.444979585612,
+      "pnl": -43.81730869992964,
+      "pnl_pct": -0.04237958573218698,
+      "date": "2026-12-23T04:06:45.108089",
+      "reason": "trailing_stop"
     }
   ],
-  "saved_at": "2026-12-22T21:12:39.222244"
+  "saved_at": "2026-12-23T04:06:45.517391"
 }
