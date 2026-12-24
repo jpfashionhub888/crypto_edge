@@ -11,7 +11,7 @@
       "cost": 1142.4929508209796,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.049419048542825264,
-      "current_price": 82119.65
+      "current_price": 81997.39
     },
     "ETH/USDT": {
       "units": 0.38092177438615726,
@@ -22,7 +22,7 @@
       "cost": 924.8623144696678,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.07585647016791294,
-      "current_price": 2411.68
+      "current_price": 2409.83
     },
     "ADA/USDT": {
       "units": 3703.9909612042998,
@@ -33,7 +33,7 @@
       "cost": 836.1790163956108,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.1,
-      "current_price": 0.22093
+      "current_price": 0.21835
     }
   },
   "trade_history": [
@@ -945,5 +945,5 @@
       "reason": "trailing_stop"
     }
   ],
-  "saved_at": "2026-12-23T21:00:34.415542"
+  "saved_at": "2026-12-24T04:13:34.448653"
 }
