@@ -4,69 +4,69 @@
     "signal": "HOLD",
     "price": 82978.37,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "ETH/USDT": {
     "prediction": 0.46709643078366864,
     "signal": "HOLD",
     "price": 2448.1,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "SOL/USDT": {
     "prediction": 0.2513564956266852,
     "signal": "AVOID",
     "price": 106.31,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "XRP/USDT": {
     "prediction": 0.4060359050380946,
     "signal": "HOLD",
     "price": 1.3436,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "ADA/USDT": {
     "prediction": 0.37598127088116984,
     "signal": "AVOID",
     "price": 0.22439,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "AVAX/USDT": {
     "prediction": 0.5697926097767497,
     "signal": "HOLD",
     "price": 9.813,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "DOGE/USDT": {
     "prediction": 0.29429237540398284,
     "signal": "AVOID",
     "price": 0.08183,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "LINK/USDT": {
     "prediction": 0.3865205659026542,
     "signal": "AVOID",
     "price": 12.316,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "DOT/USDT": {
-    "prediction": 0.4832354664928622,
+    "prediction": 0.48874477517819326,
     "signal": "HOLD",
     "price": 1.152,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   },
   "SHIB/USDT": {
-    "prediction": 0.3678727309165326,
+    "prediction": 0.3196519020567944,
     "signal": "AVOID",
     "price": 5.14e-06,
     "fear_greed": 15,
-    "btc_dominance": 54.592378487497264
+    "btc_dominance": 54.45837451266134
   }
 }
