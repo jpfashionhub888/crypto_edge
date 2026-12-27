@@ -4,69 +4,69 @@
     "signal": "HOLD",
     "price": 81376.96,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "ETH/USDT": {
     "prediction": 0.4959380252296825,
     "signal": "HOLD",
     "price": 2386.79,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "SOL/USDT": {
     "prediction": 0.4096074765339901,
     "signal": "HOLD",
     "price": 103.62,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "XRP/USDT": {
     "prediction": 0.3681250230576326,
     "signal": "AVOID",
     "price": 1.3094,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "ADA/USDT": {
     "prediction": 0.4028630954645438,
     "signal": "HOLD",
     "price": 0.21231,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "AVAX/USDT": {
     "prediction": 0.5207962104983008,
     "signal": "HOLD",
     "price": 9.158,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "DOGE/USDT": {
     "prediction": 0.46409664060338857,
     "signal": "HOLD",
     "price": 0.07864,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "LINK/USDT": {
     "prediction": 0.43006154673512964,
     "signal": "HOLD",
     "price": 11.952,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "DOT/USDT": {
     "prediction": 0.4921905419045065,
     "signal": "HOLD",
     "price": 1.1136,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   },
   "SHIB/USDT": {
-    "prediction": 0.3199233612789483,
+    "prediction": 0.33098669866036057,
     "signal": "AVOID",
     "price": 4.92e-06,
     "fear_greed": 16,
-    "btc_dominance": 55.43304974849473
+    "btc_dominance": 55.50458581461466
   }
 }
