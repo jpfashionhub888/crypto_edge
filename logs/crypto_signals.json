@@ -4,69 +4,69 @@
     "signal": "HOLD",
     "price": 81198.62,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "ETH/USDT": {
     "prediction": 0.5197851576330884,
     "signal": "HOLD",
     "price": 2387.5,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "SOL/USDT": {
     "prediction": 0.4731938610659823,
     "signal": "HOLD",
     "price": 102.85,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "XRP/USDT": {
     "prediction": 0.3934067970112851,
     "signal": "AVOID",
     "price": 1.2911,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "ADA/USDT": {
     "prediction": 0.35467266163989625,
     "signal": "AVOID",
     "price": 0.20879,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "AVAX/USDT": {
     "prediction": 0.49290630413092623,
     "signal": "HOLD",
     "price": 9.069,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "DOGE/USDT": {
     "prediction": 0.4760430773901478,
     "signal": "HOLD",
     "price": 0.078,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "LINK/USDT": {
     "prediction": 0.4808252992588875,
     "signal": "HOLD",
     "price": 11.674,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "DOT/USDT": {
     "prediction": 0.5308241087961143,
     "signal": "HOLD",
     "price": 1.0865,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   },
   "SHIB/USDT": {
     "prediction": 0.3299012422528367,
     "signal": "AVOID",
     "price": 4.9e-06,
     "fear_greed": 13,
-    "btc_dominance": 55.1390036949185
+    "btc_dominance": 55.2545251629134
   }
 }
