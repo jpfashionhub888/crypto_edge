@@ -11,7 +11,7 @@
       "cost": 1142.4929508209796,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.049419048542825264,
-      "current_price": 81198.62
+      "current_price": 80853.98
     },
     "ETH/USDT": {
       "units": 0.38092177438615726,
@@ -22,7 +22,7 @@
       "cost": 924.8623144696678,
       "reason": "EXTREME_FEAR",
       "stop_loss_pct": 0.07585647016791294,
-      "current_price": 2387.5
+      "current_price": 2357.21
     }
   },
   "trade_history": [
@@ -945,5 +945,5 @@
       "reason": "trailing_stop"
     }
   ],
-  "saved_at": "2026-12-28T12:47:28.483438"
+  "saved_at": "2026-12-29T00:24:09.461249"
 }
