@@ -1,30 +1,7 @@
 {
-  "capital": 8314.64609195671,
+  "capital": 10299.339291649063,
   "starting_capital": 10000.0,
-  "positions": {
-    "BTC/USDT": {
-      "units": 0.013738719774653555,
-      "entry_price": 83075.54255,
-      "entry_date": "2026-12-15T17:43:53.474731",
-      "highest_price": 83757.79,
-      "signal": 0.6013183403437341,
-      "cost": 1142.4929508209796,
-      "reason": "EXTREME_FEAR",
-      "stop_loss_pct": 0.049419048542825264,
-      "current_price": 80853.98
-    },
-    "ETH/USDT": {
-      "units": 0.38092177438615726,
-      "entry_price": 2425.53311,
-      "entry_date": "2026-12-21T03:14:15.526104",
-      "highest_price": 2448.1,
-      "signal": 0.7264535660382878,
-      "cost": 924.8623144696678,
-      "reason": "EXTREME_FEAR",
-      "stop_loss_pct": 0.07585647016791294,
-      "current_price": 2357.21
-    }
-  },
+  "positions": {},
   "trade_history": [
     {
       "action": "BUY",
@@ -943,7 +920,29 @@
       "pnl_pct": -0.05953926233553388,
       "date": "2026-12-27T03:33:32.594097",
       "reason": "trailing_stop"
+    },
+    {
+      "action": "SELL",
+      "symbol": "BTC/USDT",
+      "units": 0.013738719774653555,
+      "price": 80032.21767,
+      "revenue": 1098.4406713006945,
+      "pnl": -44.05227952028508,
+      "pnl_pct": -0.036633223047184305,
+      "date": "2026-12-30T01:02:43.474821",
+      "reason": "trailing_stop"
+    },
+    {
+      "action": "SELL",
+      "symbol": "ETH/USDT",
+      "units": 0.38092177438615726,
+      "price": 2328.9287400000003,
+      "revenue": 886.2525283916578,
+      "pnl": -38.60978607800996,
+      "pnl_pct": -0.03982809783206776,
+      "date": "2026-12-30T01:02:43.869836",
+      "reason": "trailing_stop"
     }
   ],
-  "saved_at": "2026-12-29T19:26:51.067520"
+  "saved_at": "2026-12-30T01:02:44.288913"
 }
